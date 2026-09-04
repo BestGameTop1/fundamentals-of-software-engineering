@@ -1,1 +1,3 @@
-# fundamentals-of-software-engineering
+## Student Info
+- Ініціали: О.А.В.
+- Група: 372
